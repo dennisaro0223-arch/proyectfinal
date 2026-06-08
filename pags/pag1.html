@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title>
+    <link rel="stylesheet" href="../css/style1.css">
+    <link rel="icon" href="../img/html.png">
+</head>
+<body>
+    <header class="cabecera">
+        <div class="logo">
+            <h1>PAGINA DE : LUIS DENNIS ARO SILLERICO</h1>
+        </div>
+    </header>
+
+    <div class="contenedor-principal">
+        <aside class="barra">
+            <nav class="menu">
+                <ul>
+                    <li class="menu-desplegable">
+                        <a href="#" class="men-des-btn">MENÚ</a>
+                        <ul class="contenido">
+                            <li><a href="#">Página 1</a></li>
+                            <li><a href="../pags/pag2.html">Página 2</a></li>
+                            <li><a href="../pags/pag3.html">Página 3</a></li>
+                            <li><a href="../pags/pag4.html">Página 4</a></li>
+                            <li><a href="../pags/pag5.html">Página 5</a></li>
+                            <li><a href="../index.html">Página Principal</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="cont">
+            <nav class="nav">
+                <u><h2>Menu de navegación:</h2></u><br>
+                <ul>
+                    <li><a href="#imagenes">IMAGENES</a></li>
+                    <li><a href="#listas">LISTAS</a></li>
+                    <li><a href="#tabla">TABLA</a></li>
+                    <li><a href="#formulario">FORMULARIO</a></li>
+                </ul>
+            </nav>
+            <hr>
+            <br>
+            <section id="imagenes">
+                <u><h2>IMÁGENES:</h2><br></u>
+                Para insertar imágenes en HTML debes utilizar la etiqueta vacía <b>(img)</b>, la cual no necesita una etiqueta de cierre y requiere obligatoriamente el atributo <b>(src)</b> para indicar la ruta del archivo. <br><br>
+                <p>Por ejemplo:</p><br><br>
+                <center><img src="../img/pag1-imagenes.PNG" alt=""><br><br></center>
+                <p>Ahora insertaremos 2 imagenes que estaran divididas en 2 columnas...</p><br><br>
+                <div class="imagen">
+                <img src="../img/xampp.png" alt="" width="370px">
+                <img src="../img/basededatos.jpg" alt="" width="370px">
+                </div>
+                <hr>
+                <br>
+            </section>
+            <section id="listas">
+                <h2><u>LISTAS:</u></h2><br>
+                <p>En HTML existen tres tipos principales de listas para organizar el contenido semánticamente: Listas desordenadas <b>(ul)</b>, listas ordenadas <b>(ol)</b> y listas de descripción <b>(dl)</b>. Cada una de ellas sirve para estructurar los datos de forma limpia y accesible de acuerdo con el tipo de información que vayas a representar en tu sitio web. <br><br> A continuación se detalla el funcionamiento de cada tipo de lista</p><br>
+                <u><h3>LISTAS DESORDENADAS (ul)</h3></u><br>
+                <p>Se usan cuando el orden de los elementos no importa (como una lista de compras).</p>
+                <ul>
+                    <li>Etiqueta pricipal <b>( ul )</b></li>
+                    <li>Elementos de la lista <b>( li )</b></li>
+                </ul><br>
+                <p>Ahora veremos un ejemplo:</p><br>
+                <center><img src="../img/listas1.PNG" alt=""></center><br>
+                <u><h3>LISTAS ORDENADAS (NUMERADAS)</h3></u><br>
+                <p>Se usan cuando el orden de los pasos es importante (como una receta)</p><br>
+                <ol>
+                    <li>Etiqueta principal <b>( ol )</b></li><br>
+                    <li>Elementos de la lista <b>( li )</b></li>
+                </ol><br>
+                <p>Ahora veremos un ejemplo:</p><br>
+                <center><img src="../img/listas2.PNG" alt=""></center><br>
+                <u><h3>LISTAS DE DESCRIPCIÓN O DEFINICIÓN:</h3></u><br>
+                <p>Son perfectas para glosarios, diccionarios o listas de términos con su respectiva explicación.</p><br>
+                <dl>
+                    <dt>HTML</dt>
+                    <dd>Lenguaje de marcado para estructurar páginas web.</dd><br>
+                    <dt>CSS</dt>
+                    <dd>Lenguaje de estilos para diseñar el aspecto de la web.</dd>
+                </dl><br>
+                <u><h3>LISTAS ANIDADAS (UNO DENTRO DE OTRA):</h3></u><br>
+                <p>Ejemplo:</p><br>
+                <center>
+                <ul>
+                    <li>Bebidas calientes
+                        <ul>
+                            <li>Café</li>
+                            <li>Té</li>
+                        </ul>
+                    </li>
+                    <li>Bebidas frías
+                        <ul>
+                            <li>Refrescos</li>
+                            <li>Jugos</li>
+                        </ul>
+                    </li>
+                </ul>
+                </center>
+            </section>
+            <hr>
+            <br>
+            <section id="tabla">
+                <u><h2>TABLAS:</h2></u><br>
+                <p>Las tablas HTML permiten organizar y mostrar datos estructurados en filas y columnas. Para crearlas, se utiliza un conjunto de etiquetas anidadas que definen la estructura general, las secciones semánticas y el comportamiento de las celdas.</p><br>
+                <p>Ahora veremos un ejemplo:</p><br>
+                <center><br>
+                    <h3>CONVERSOR DE UNIDADES (LONGITUD):</h3><br>
+                <table>
+                    <tr>
+                        <th colspan="8">LONGITUD</th>
+                    </tr>
+                    <tr>
+                        <th>UNIDAD</th>
+                        <th>PULGADAS</th>
+                        <th>PIES</th>
+                        <th>MILLAS</th>
+                        <th>MILIMETROS</th>
+                        <th>CENTIMETROS</th>
+                        <th>METROS</th>
+                        <th>KILOMETROS</th>
+                    </tr>
+                    <tr>
+                        <th>PULGADAS</th>
+                        <td>1</td>
+                        <td>0.0833</td>
+                        <td>-</td>
+                        <td>25.4</td>
+                        <td>2.54</td>
+                        <td>0.0254</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <th>PIES</th>
+                        <td>12</td>
+                        <td>1</td>
+                        <td>-</td>
+                        <td>304.8</td>
+                        <td>30.48</td>
+                        <td>0.3048</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <th>MILLAS</th>
+                        <td>63.360</td>
+                        <td>5.280</td>
+                        <td>1</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>1,609.344</td>
+                        <td>1,609344</td>
+                    </tr>
+                    <tr>
+                        <th>MILIMETROS</th>
+                        <td>0.03937</td>
+                        <td>0.003281</td>
+                        <td>-</td>
+                        <td>1</td>
+                        <td>0.1</td>
+                        <td>0.001</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <th>CENTIMETROS</th>
+                        <td>0.3937</td>
+                        <td>0.032808</td>
+                        <td>-</td>
+                        <td>10</td>
+                        <td>1</td>
+                        <td>0.01</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <th>METROS</th>
+                        <td>39.3701</td>
+                        <td>3.28084</td>
+                        <td>-</td>
+                        <td>1.000</td>
+                        <td>100</td>
+                        <td>1</td>
+                        <td>0.001</td>
+                    </tr>
+                    <tr>
+                        <th>KILOMETROS</th>
+                        <td>39,370</td>
+                        <td>3,280.8</td>
+                        <td>0.62137</td>
+                        <td>-</td>
+                        <td>100,000</td>
+                        <td>1,000</td>
+                        <td>1</td>
+                    </tr>
+                </table>
+                <br>
+                <br>
+                <h3>TABLA DE MULTIPLICAR:</h3><br>
+                <table>
+                    <th>X</th>
+                    <th>1</th>
+                    <th>2</th>
+                    <th>3</th>
+                    <th>4</th>
+                    <th>5</th>
+                    <th>6</th>
+                    <th>7</th>
+                    <th>8</th>
+                    <th>9</th>
+                    <th>10</th>
+                    <tr>
+                        <th>1</th>
+                        <td>1</td>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>4</td>
+                        <td>5</td>
+                        <td>6</td>
+                        <td>7</td>
+                        <td>8</td>
+                        <td>9</td>
+                        <td>10</td>
+                    </tr>
+                    <tr>
+                        <th>2</th>
+                        <td>2</td>
+                        <td>4</td>
+                        <td>6</td>
+                        <td>8</td>
+                        <td>10</td>
+                        <td>12</td>
+                        <td>14</td>
+                        <td>16</td>
+                        <td>19</td>
+                        <td>20</td>
+                    </tr>
+                    <tr>
+                        <th>3</th>
+                        <td>3</td>
+                        <td>6</td>
+                        <td>9</td>
+                        <td>12</td>
+                        <td>15</td>
+                        <td>18</td>
+                        <td>21</td>
+                        <td>24</td>
+                        <td>27</td>
+                        <td>30</td>
+                    </tr>
+                    <tr>
+                        <th>4</th>
+                        <td>4</td>
+                        <td>8</td>
+                        <td>12</td>
+                        <td>16</td>
+                        <td>20</td>
+                        <td>24</td>
+                        <td>28</td>
+                        <td>32</td>
+                        <td>36</td>
+                        <td>40</td>
+                    </tr>
+                    <tr>
+                        <th>5</th>
+                        <td>5</td>
+                        <td>10</td>
+                        <td>15</td>
+                        <td>20</td>
+                        <td>25</td>
+                        <td>30</td>
+                        <td>35</td>
+                        <td>40</td>
+                        <td>45</td>
+                        <td>50</td>
+                    </tr>
+                    <tr>
+                        <th>6</th>
+                        <td>6</td>
+                        <td>12</td>
+                        <td>18</td>
+                        <td>24</td>
+                        <td>30</td>
+                        <td>36</td>
+                        <td>42</td>
+                        <td>48</td>
+                        <td>54</td>
+                        <td>60</td>
+                    </tr>
+                    <tr>
+                        <th>7</th>
+                        <td>7</td>
+                        <td>14</td>
+                        <td>21</td>
+                        <td>28</td>
+                        <td>35</td>
+                        <td>42</td>
+                        <td>49</td>
+                        <td>56</td>
+                        <td>63</td>
+                        <td>70</td>
+                    </tr>
+                    <tr>
+                        <th>8</th>
+                        <td>8</td>
+                        <td>16</td>
+                        <td>24</td>
+                        <td>32</td>
+                        <td>40</td>
+                        <td>48</td>
+                        <td>56</td>
+                        <td>64</td>
+                        <td>72</td>
+                        <td>80</td>
+                    </tr>
+                    <tr>
+                        <th>9</th>
+                        <td>9</td>
+                        <td>18</td>
+                        <td>27</td>
+                        <td>36</td>
+                        <td>45</td>
+                        <td>54</td>
+                        <td>63</td>
+                        <td>72</td>
+                        <td>81</td>
+                        <td>90</td>
+                    </tr>
+                    <tr>
+                        <th>10</th>
+                        <td>10</td>
+                        <td>20</td>
+                        <td>30</td>
+                        <td>40</td>
+                        <td>50</td>
+                        <td>60</td>
+                        <td>70</td>
+                        <td>80</td>
+                        <td>90</td>
+                        <td>100</td>
+                    </tr>
+                </table>
+                </center>
+            </section><br><br>
+            <hr><br>
+            <section id="formulario">
+                <u><h2>FORMULARIO:</h2></u><br>
+                <p>A continuación veremos un ejemplo de formulario...</p><br><br>
+                <center>
+                <div class="contenedor-formulario">
+                    <h2>Escríbenos . . .</h2>
+                    <form>
+                        <div class="grupo-campo">
+                            <label for="nombre">Nombre:</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Escriba su nombre" required>
+                        </div>
+                        <div class="grupo-campo">
+                            <label for="correo">Correo:</label>
+                            <input type="email" id="correo" name="correo" placeholder="Eacriba su correo" required>
+                        </div>
+                        <div class="grupo-campo">
+                            <label for="motivo">Motivo de consulta:</label>
+                            <select name="motivo" id="motivo">
+                                <option value="soporte">Soporte Técnico</option>
+                                <option value="ventas">Ventas / Presupuesto</option>
+                                <option value="otro">Otro motivo</option>
+                            </select>
+                        </div>
+                        <div class="grupo-campo">
+                            <label for="mensaje">Mensaje:</label>
+                            <textarea name="mensaje" id="mensaje" placeholder="Escribe tu mensaje aquí" required></textarea>
+                        </div>
+                        <button type="submit">Enviar formulario</button>
+                        </center>
+                    </form>
+                </div>
+            </section>
+        </main>
+    </div>
+    <footer class="pie">
+        <p>&copy; 2026 - Creado por: Luis Dennis Aro Sillerico</p>
+    </footer>
+</body>
+</html>

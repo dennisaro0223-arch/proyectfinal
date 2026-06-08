@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONVERSOR DE BASES - JS</title>
+    <link rel="stylesheet" href="../css/style4.css">
+    <link rel="icon" href="../img/js1.png">
+</head>
+<body>
+    <header class="cabecera">
+        <div class="logo">
+            <h1>PAGINA DE : LUIS DENNIS ARO SILLERICO</h1>
+        </div>
+    </header>
+
+    <div class="contenedor-principal">
+        <aside class="barra">
+            <nav class="menu">
+                <ul>
+                    <li class="menu-desplegable">
+                        <a href="#" class="men-des-btn">MENÚ</a>
+                        <ul class="contenido">
+                            <li><a href="../pags/pag1.html">Página 1</a></li>
+                            <li><a href="../pags/pag2.html">Página 2</a></li>
+                            <li><a href="../pags/pag3.html">Página 3</a></li>
+                            <li><a href="#">Página 4</a></li>
+                            <li><a href="../pags/pag5.html">Página 5</a></li>
+                            <li><a href="../index.html">Página Principal</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="cont">
+            <center>
+            <div class="container">
+                <h1 class="h1">Conversor de Bases</h1>
+                <p class="subtitle">Escribe en cualquier campo para convertir automaticamente:</p>
+
+                <div class="input-group" id="group-dec">
+                    <label for="dec">Decimal</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="dec" placeholder="Ej: 255" autocomplete="off">
+                        <span class="base-tag">Base 10</span>
+                    </div>
+                    <div class="error-msg">Caracteres inválidos para Base 10 (0-9)</div>
+                </div>
+
+                <div class="input-group" id="group-bin">
+                    <label for="bin">Binario</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="bin" placeholder="Ej: 11111111" autocomplete="off">
+                        <span class="base-tag">Base 2</span>
+                    </div>
+                    <div class="error-msg">Caracteres inválidos para Base 2 (0,1)</div>
+                </div>
+
+                <div class="input-group" id="group-oct">
+                    <label for="oct">Octal</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="oct" placeholder="Ej: 377" autocomplete="off">
+                        <span class="base-tag">Base 8</span>
+                    </div>
+                    <div class="error-msg">Caracteres inválidos para Base 8 (0-7)</div>
+                </div>
+
+                <div class="input-group" id="group-hex">
+                    <label for="hex">Hexadecimal</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="hex" placeholder="Ej: FF" autocomplete="off">
+                        <span class="base-tag">Base 16</span>
+                    </div>
+                    <div class="error-msg">Caracteres inválidos para Base 16 (0-9, A-F)</div>
+                </div>
+
+                <button class="btn-clear" id="btnClear">Limpiar Campos</button>
+            </div>
+            </center>
+        </main>
+    </div>
+    <footer class="pie">
+        <p>&copy; 2026 - Creado por: Luis Dennis Aro Sillerico</p>
+    </footer>
+
+    <script src="../js/script4.js"></script>
+</body>
+</html>
